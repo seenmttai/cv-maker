@@ -1,0 +1,10 @@
+<div class="template-card">
+    <div class="template-header"><h3 class="template-title">2. Corporate Blue Header</h3><button class="download-btn" data-target="cv-template-2"><i class="fas fa-download"></i> Download PDF</button></div>
+    <div class="cv-container"><div class="cv-content"><div id="cv-template-2" class="cv-template cv-style-blue-corp">
+        <div class="header-main"><h1 data-cv="name">Your Name</h1><div class="contact-info" data-cv="contact-info-2"></div></div>
+        <div data-cv-section-slot="education"><div class="section-title" data-cv-section-title></div><div data-cv-section-content></div></div>
+        <div data-cv-section-slot="experience"><div class="section-title" data-cv-section-title></div><div data-cv-section-content></div></div>
+        <div data-cv-section-slot="courses"><div class="section-title" data-cv-section-title></div><div data-cv-section-content></div></div>
+        <div data-cv-section-slot="achievements"><div class="section-title" data-cv-section-title></div><div data-cv-section-content></div></div>
+    </div></div></div>
+</div>

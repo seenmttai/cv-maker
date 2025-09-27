@@ -1,0 +1,9 @@
+<div class="template-card">
+    <div class="template-header"><h3 class="template-title">8. Modern Complex Layout</h3><button class="download-btn" data-target="cv-template-8"><i class="fas fa-download"></i> Download PDF</button></div>
+    <div class="cv-container"><div class="cv-content"><div id="cv-template-8" class="cv-template cv-style-modern-complex">
+        <div class="header-main"><div><h1 class="name" data-cv="name">Your Name</h1><div class="tagline" data-cv="tagline"></div></div><div class="header-contact" data-cv="contact-info-8"></div></div>
+        <div data-cv-section-slot="education"><div class="section-header" data-cv-section-title></div><div data-cv-section-content></div></div>
+        <div data-cv-section-slot="experience"><div class="section-header" data-cv-section-title></div><div data-cv-section-content></div></div>
+        <div data-cv-section-slot="achievements"><div class="section-header" data-cv-section-title></div><div data-cv-section-content></div></div>
+    </div></div></div>
+</div>

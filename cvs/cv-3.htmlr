@@ -1,0 +1,11 @@
+<div class="template-card">
+     <div class="template-header"><h3 class="template-title">3. Grid & Table Layout</h3><button class="download-btn" data-target="cv-template-3"><i class="fas fa-download"></i> Download PDF</button></div>
+    <div class="cv-container"><div class="cv-content"><div id="cv-template-3" class="cv-template cv-style-blue-grid">
+        <div class="header-main"><h1 data-cv="name">Your Name</h1><div class="contact-info" data-cv="contact-info-3"></div></div>
+        <div data-cv-section-slot="summary"><div class="section-header" data-cv-section-title></div><div class="objective-text" data-cv-section-content></div></div>
+        <div data-cv-section-slot="education"><div class="section-header" data-cv-section-title></div><div data-cv-section-content></div></div>
+        <div data-cv-section-slot="experience"><div class="section-header" data-cv-section-title></div><div data-cv-section-content></div></div>
+        <div data-cv-section-slot="skills"><div data-cv-section-content></div></div>
+        <div data-cv-section-slot="achievements"><div class="section-header" data-cv-section-title></div><div data-cv-section-content></div></div>
+    </div></div></div>
+</div>

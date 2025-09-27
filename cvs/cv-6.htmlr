@@ -1,0 +1,12 @@
+<div class="template-card">
+    <div class="template-header"><h3 class="template-title">6. Objective Top Layout</h3><button class="download-btn" data-target="cv-template-6"><i class="fas fa-download"></i> Download PDF</button></div>
+    <div class="cv-container"><div class="cv-content"><div id="cv-template-6" class="cv-template cv-style-objective-top">
+        <div class="header-main"><h1 data-cv="name">Your Name</h1><div class="contact-info" data-cv="contact-info-6"></div></div>
+        <div data-cv-section-slot="summary"><div class="section-header" data-cv-section-title></div><div class="objective" data-cv-section-content></div></div>
+        <div data-cv-section-slot="education"><div class="section-header" data-cv-section-title></div><div data-cv-section-content></div></div>
+        <div data-cv-section-slot="experience"><div class="section-header" data-cv-section-title></div><div data-cv-section-content></div></div>
+        <div data-cv-section-slot="leadership"><div class="section-header" data-cv-section-title></div><div data-cv-section-content></div></div>
+        <div data-cv-section-slot="courses"><div class="section-header" data-cv-section-title></div><div data-cv-section-content></div></div>
+        <div data-cv-section-slot="skills"><div class="section-header" data-cv-section-title></div><div data-cv-section-content></div></div>
+    </div></div></div>
+</div>
